@@ -16,3 +16,8 @@ Goal  : 2021/08/11/WED
 > 3인 합작 러프 마감하기   
 > 휴학신청하기   
 
+
+[1과목](https://github.com/JuNijen/Industrial-Engineer-Information-Processing/wiki/1%EA%B3%BC%EB%AA%A9_%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4)
+ 
+
+
